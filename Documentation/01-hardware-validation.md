@@ -1,4 +1,4 @@
-[01-hardware-validation.md](https://github.com/user-attachments/files/36300546/01-hardware-validation.md)
+
 # 01 — Hardware Validation and Storage Risk Assessment
 
 [← Back to project overview](../README.md)
