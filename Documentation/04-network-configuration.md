@@ -79,4 +79,4 @@ The devices currently share a LAN without dedicated VLAN segmentation. A comprom
 
 **Security principles:** Attack surface reduction, least privilege, availability, and defense in depth.
 
-[Next: SSH hardening](05-ssh-hardening.md)
+
